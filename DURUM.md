@@ -21,5 +21,5 @@ Toplam ekran kartı belleği hedefi 13–15 GiB. R21 hedef dünyaları 13,43–1
 
 R21 sonunda R19-Test içindeki DistantObject ayarı yedekten tamamlandı. 15/15 dosyanın SHA256 değerleri ilk ölçümle aynı. Tekrarlanan ayar kaybı ilk öncelik. R22 henüz başlamadı.
 
-## Öncelik değişikliği · GitHub Releases aktarımı
-27 Aralık 13.18 itibarıyla r21-andromeda-20261227 taslak aktarımı sürüyordu. İlk 3/14 parça doğrulandı. Yeni ajan önce yerel proje kökündeki DEEPSEEK-DEVIR.md dosyasını okusun. Çalışan yükleyiciyi çoğaltma. 14 şifreli parça ve 3 yardımcı dosya doğrulanmadan tamamlandı sayma. Şifreleme anahtarı yerel kalacak. Git LFS ve ücretli işlemler yok.
+## GitHub Releases aktarımı · tamamlandı
+r21-andromeda-20261227 aktarımı 27 Aralık 2026 14.02.58'de COMPLETE verdi. GitHub API doğrulaması 27 Aralık 14.42: sürüm taslak değil, yayımlanmış, 17 varlığın tamamı uploaded. 14 KSP-0xx.bin parçası, OKU.txt, GeriYukle.py ve SHA256SUMS.txt uzakta; ANAHTAR.txt yalnız yerelde kaldı. İkinci yükleme, pack.py, scan.py, Git LFS veya anahtar değişikliği yapılmadı. Öncelik değişikliği kapandı, sıra normal K01'de.

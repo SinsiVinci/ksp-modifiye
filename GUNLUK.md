@@ -20,3 +20,9 @@ Dorau uyumluluğu, araçla kademeli iniş, dik kamera ve bellek ölçümü. Ayr�
 
 ## Devir · Codex → sonraki ajan
 Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile karşılaştırıldığında 50 yeni, 4 eksik kimlik. DiRT, LunaCompat, LunaMultiplayer, ThroughTheEyesOfaKerbal eski listede olup güncel CKAN listesinde yok. Yeniden kurma talimatı değildir. Bu devir oturumunda oyun çalıştırılmadı. Sonraki adım K01, sahibi yok.
+
+## 27 Aralık 2026 14.42 · OpenCode / DeepSeek · R21 aktarım doğrulaması ve K01 sahipliği
+- Önceki commit a50514e. DEEPSEEK-DEVIR.md ve AGENTS.md okundu. Yerel ksp-modifiye main ile eşit ve temizdi.
+- Yedek yükleyicisi çalışmıyordu; upload.log son satırı COMPLETE ve 17 varlık veriyordu. İkinci yükleme başlatılmadı, publish.py/pack.py/scan.py çalıştırılmadı.
+- GitHub API: r21-andromeda-20261227 taslak değil, ön sürüm değil, 2026-12-27T11:02:51Z yayımlanmış, 17 varlığın tamamı uploaded. ANAHTAR.txt yerelde kaldı.
+- R21 aktarımı kapandı. K01 sahipliği ISLER.md'ye işlendi. Oyun ve CKAN süreci çalışmıyor.

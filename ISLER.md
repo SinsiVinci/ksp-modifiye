@@ -1,6 +1,6 @@
 # Görevler · R22 ile başla
 
-**Aktif sahip yok.** Son sahip Codex, R21 kapandı. İlk görev K01. Ajan seçimi kullanıcıya ait. Aynı anda tek yazıcı. İş alırken bu satırı değiştir, gönderimin başarılı olduğunu doğrula. Bitirirken açık kalan ilk adımı ve çalışma dizinini bırak.
+**Aktif sahip: OpenCode / DeepSeek, görev K01, başlangıç 27 Aralık 2026 14.42.** R21 GitHub aktarımı doğrulanıp kapandı. Aynı anda tek yazıcı. İş alırken bu satırı değiştir, gönderimin başarılı olduğunu doğrula. Bitirirken açık kalan ilk adımı ve çalışma dizinini bırak.
 
 ## K01 · Öncelikli · DistantObject ayarının kaybolması
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
