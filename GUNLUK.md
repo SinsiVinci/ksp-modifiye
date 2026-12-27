@@ -28,3 +28,12 @@ Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile ka
 - R21 aktarımı kapandı. K01 sahipliği ISLER.md'ye işlendi. Oyun ve CKAN süreci çalışmıyor.
 - Oyun öncesi K01 incelemesi 14.5x: Andromeda CKAN kaydında DistantObject 2.2.1.8; resmi sürüm kutusu SHA256 eb32c6ea... CKAN indirme özetiyle aynı. Kutudaki ve yerel DistantObject.dll aynı f7e91744... Kutunun CHANGE_LOG.md 2.2.1.8'de #65 düzeltmesini yazıyor; ancak DLL kendini 2.2.1.7 /L bildiriyor ve düzeltme commiti 772506589f'in OnFlightReady metodunu içermiyor. Paket eski DLL taşıyor.
 - R20/R21 loglarında R19-Test geçmiyor; R20-Lab ve R21-Lab kullanılmış. R19-Test/AddOns/DistantObject klasörü 12.23.31'de yeniden oluşturulmuş, Settings.cfg 19061cfe... yedekle aynı. Sıradaki: R22-Lab kopyasında canlı varlık ve hash ölçümü.
+
+## 27 Aralık 2026 15.1x · OpenCode / DeepSeek · K01 tamamlandı
+- K01 yeniden üretimi R22-Lab kopyasında yapıldı. R19-Test'in 15 dosyası R22/Kayit olarak yedeklendi; ilk yeniden üretim kopyası R22/Lab-repro'da korundu.
+- İlk canlı oturumda 15:03:17.398'de KSPe kaynak R19-Test/AddOns/DistantObject/Settings.cfg ve klasörünü sildi; lab Settings.cfg 19061cfe... aynı kaldı. KSP.log DistantObject 2.2.1.7 /L ve KSPe.Light.DOE 2.5.5.3 yüklüyor.
+- Kök neden: KSPe.IO.HierarchySave<T>.Migrate eski yolu HighLogic.CurrentGame.Title'dan türetiyor; kopya kayıt klasörü R22-Lab iken Title R19-Test (CAREER) kaldığı için Directory.Migrate R19-Test/AddOns/DistantObject'ı R22-Lab'a kopyalayıp kaynağı sildi. İnceleme KSPe RELEASE/Light/2.5.5.3/DOE (cd514f5c...) kaynağında doğrulandı.
+- R19-Test 15/15 dosya R22/Kayit'tan geri kondu. R22-Lab yeniden temiz kopyalandı; 8 sfs dosyasındaki üst düzey Title R22-Lab (CAREER) yapıldı. Mod kaldırılmadı.
+- İki temiz kapanış: oturum 2 (PID 21264, 15:11:13-15:12:02) ve oturum 3 (PID 21544, 15:13:58-15:14:48). Her ikisinde kaynak 15 dosya, 8 sfs ve Settings.cfg 19061cfe... hash farkı sıfır; watcher 15:09 sonrası R19-Test olayı yazmadı.
+- R22Probe.dll Andromeda/GameData/R22Probe'dan çıkarıldı (ADC6F774... R22/R22Probe.dll ile aynı); R22-Lab R22/Lab-after altına taşındı. CKAN ve watcher kapatıldı; süreç kalmadı.
+- Gelecek kopya kayıtlar için kural TEST.md'ye eklendi: kopyanın tüm sfs dosyalarındaki Title klasör adıyla aynı olmalı. K01 kapandı, sıradaki açık görev K02.
