@@ -26,3 +26,5 @@ Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile ka
 - Yedek yükleyicisi çalışmıyordu; upload.log son satırı COMPLETE ve 17 varlık veriyordu. İkinci yükleme başlatılmadı, publish.py/pack.py/scan.py çalıştırılmadı.
 - GitHub API: r21-andromeda-20261227 taslak değil, ön sürüm değil, 2026-12-27T11:02:51Z yayımlanmış, 17 varlığın tamamı uploaded. ANAHTAR.txt yerelde kaldı.
 - R21 aktarımı kapandı. K01 sahipliği ISLER.md'ye işlendi. Oyun ve CKAN süreci çalışmıyor.
+- Oyun öncesi K01 incelemesi 14.5x: Andromeda CKAN kaydında DistantObject 2.2.1.8; resmi sürüm kutusu SHA256 eb32c6ea... CKAN indirme özetiyle aynı. Kutudaki ve yerel DistantObject.dll aynı f7e91744... Kutunun CHANGE_LOG.md 2.2.1.8'de #65 düzeltmesini yazıyor; ancak DLL kendini 2.2.1.7 /L bildiriyor ve düzeltme commiti 772506589f'in OnFlightReady metodunu içermiyor. Paket eski DLL taşıyor.
+- R20/R21 loglarında R19-Test geçmiyor; R20-Lab ve R21-Lab kullanılmış. R19-Test/AddOns/DistantObject klasörü 12.23.31'de yeniden oluşturulmuş, Settings.cfg 19061cfe... yedekle aynı. Sıradaki: R22-Lab kopyasında canlı varlık ve hash ölçümü.

@@ -5,6 +5,8 @@
 ## K01 · Öncelikli · DistantObject ayarının kaybolması
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
 
+Ara durum 27 Aralık 14.5x: CKAN 2.2.1.8 kaydının resmi kutusu ve yerel DLL aynı (SHA256 f7e91744...). Buna karşın DLL kendini 2.2.1.7 /L bildiriyor ve yukarı akış 772506589f düzeltmesindeki OnFlightReady metodunu içermiyor. Yani CKAN paketi düzeltmeyi değil, eski DERLENMİŞ DLL'i taşıyor. R20/R21 loglarında yalnız R20-Lab/R21-Lab geçiyor; R19-Test loglarda yok. R19-Test/AddOns/DistantObject 12.23.31'de yeniden oluşturulmuş. Sıradaki adım R22-Lab kopyasıyla yalıtılmış canlı ölçüm.
+
 ## K02 · Kamera, beyaz iz ve fırlatma rampası
 R21/Ovin-Kamera10.png ve Lapat-Kamera10.png ile Lapat-Yakin.png karşılaştır. İz aralıklı. Aynı yerde motorlar kapalıyken sabit kamera ve farklı açıyla seri görüntü al. Efekt, çarpışma, ışık, araç ters dönmesi ve kamera mesafesini ayrı ayrı kontrol et. R21 başında ters açıdan sonra SpaceCenterBuildingCollider.OnMouseOver 1577 ve OnMouseExit 1 istisna. Korelasyon var, neden kesin değil. Yeni oturumda negatif açı kullanmadan tekrar say. Logları susturma.
 
