@@ -20,3 +20,6 @@ Tek kalıcı R21 yaması GameData/zzz_R21_Dorau.cfg. Dorau halkası tiles 1 → 
 Toplam ekran kartı belleği hedefi 13–15 GiB. R21 hedef dünyaları 13,43–14,25 GiB. Rampada 15,16 GiB ile hedef aşıldı. Dorau tek temizlikte 480 MiB azalma. Kalıcı sınır ve uzun test yok. Ovin 89–121, Lapat 83–109, Bis 87–110 FPS kısa çekim örnekleri. Bis geçişinde 5,3 FPS ve 1598 ms kare süresi görüldü. Grafik ayarı düşürülmedi.
 
 R21 sonunda R19-Test içindeki DistantObject ayarı yedekten tamamlandı. 15/15 dosyanın SHA256 değerleri ilk ölçümle aynı. Tekrarlanan ayar kaybı ilk öncelik. R22 henüz başlamadı.
+
+## Öncelik değişikliği · GitHub Releases aktarımı
+27 Aralık 13.18 itibarıyla r21-andromeda-20261227 taslak aktarımı sürüyordu. İlk 3/14 parça doğrulandı. Yeni ajan önce yerel proje kökündeki DEEPSEEK-DEVIR.md dosyasını okusun. Çalışan yükleyiciyi çoğaltma. 14 şifreli parça ve 3 yardımcı dosya doğrulanmadan tamamlandı sayma. Şifreleme anahtarı yerel kalacak. Git LFS ve ücretli işlemler yok.
