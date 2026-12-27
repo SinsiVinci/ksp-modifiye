@@ -1,0 +1,101 @@
+Dosya	Hangar	Parça sayısı	Güncellenen parça türleri	Kayıt sürümü
+Filo 001 - ISS-Crew	VAB	11	0	1.2.2
+Filo 002 - ISS-Hub	VAB	8	0	1.2.2
+Filo 003 - Iris-class spaceplane	VAB	154	0	1.12.2
+Filo 004 - OKTO Mun Surveyor	VAB	56	0	1.12.0
+Filo 005 - R-3 - X-1 Micro Shuttle	VAB	30	0	1.12.0
+Filo 006 - S-15 StratoLancer	VAB	126	0	1.12.0
+Filo 007 - SENTINEL 1	VAB	13	0	1.12.0
+Filo 008 - MinmusTraveller4	VAB	55	0	1.10.1
+Filo 009 - PencilRocket	VAB	14	0	1.10.1
+Filo 010 - ReentryCapsule	VAB	14	0	1.10.1
+Filo 011 - Grapple Rescue 1	VAB	39	1	1.0.4
+Filo 012 - Grapple Rescue 2	VAB	40	1	1.0.4
+Filo 013 - Meteor Grapple 1	VAB	29	1	1.0.4
+Filo 014 - Meteor Grapple 2	VAB	31	1	1.0.4
+Filo 015 - Ore Extractor Pod1	VAB	74	1	1.0.4
+Filo 016 - ISS-Tug	VAB	14	2	1.2.2
+Filo 017 - KIRR-EPC	VAB	233	2	1.0.4
+Filo 018 - MG2+NIV1	VAB	44	2	1.0.4
+Filo 019 - NKO Ferry1	VAB	70	2	1.0.4
+Filo 020 - Radial	VAB	30	2	1.3.0
+Filo 021 - STS Mk0 - Super Tiny Shuttle	VAB	50	2	1.1.3
+Filo 022 - Sputnik	VAB	36	2	1.3.0
+Filo 023 - Sputnik2	VAB	51	2	1.3.0
+Filo 024 - Thor	VAB	21	2	1.3.0
+Filo 025 - Tour-X2	VAB	25	2	1.0.2
+Filo 026 - x10	VAB	44	2	1.3.0
+Filo 027 - BaySat1	VAB	29	3	1.0.4
+Filo 028 - BaySat5	VAB	30	3	1.0.4
+Filo 029 - Castor1	VAB	42	3	1.0.4
+Filo 030 - K-POD1	VAB	21	3	1.0.4
+Filo 031 - K-POD2	VAB	24	3	1.0.4
+Filo 032 - Lander mk1	VAB	134	3	1.3.0
+Filo 033 - Mini Lander 1	VAB	66	3	1.0.4
+Filo 034 - MiniSAT1	VAB	28	3	1.0.4
+Filo 035 - OR-X1	VAB	31	3	1.0.4
+Filo 036 - OR-X3	VAB	33	3	1.0.4
+Filo 037 - OTOUR-A3	VAB	29	3	1.0.4
+Filo 038 - OX-1	VAB	23	3	1.0.3
+Filo 039 - RX-1	VAB	37	3	1.0.2
+Filo 040 - Spud3	VAB	85	3	1.3.0
+Filo 041 - Sputnik1	VAB	95	3	1.3.0
+Filo 042 - TOUR-A3	VAB	12	3	1.0.4
+Filo 043 - Tour-O2	VAB	35	3	1.0.2
+Filo 044 - IPP	VAB	40	4	1.0.4
+Filo 045 - O-X1	VAB	37	4	1.0.2
+Filo 046 - ScanSat1	VAB	26	4	1.0.4
+Filo 047 - Sputnik1.5	VAB	49	4	1.3.0
+Filo 048 - BaySat5L+DV	VAB	35	5	1.0.4
+Filo 049 - MLS2	VAB	66	5	1.0.4
+Filo 050 - MiniXplorer1	VAB	31	5	1.0.4
+Filo 051 - KSA Vega + Sentinel-2K	VAB	74	6	1.2.2
+Filo 052 - SSAT1	VAB	36	6	1.0.4
+Filo 053 - MK2-MiniProbe1-SSTO1	SPH	107	5	1.0.4
+Filo 054 - BL-X2	SPH	64	0	1.0.4
+Filo 055 - BL-X3	SPH	63	0	1.0.4
+Filo 056 - Bee	SPH	20	0	1.3.0
+Filo 057 - Birdeye1	SPH	21	0	1.0.4
+Filo 058 - Karlsberg-X1	SPH	47	0	1.0.4
+Filo 059 - Luci-X1	SPH	31	0	1.0.4
+Filo 060 - Luci-X2	SPH	35	0	1.0.4
+Filo 061 - Moth-X1	SPH	22	0	1.0.4
+Filo 062 - Myotis-X1	SPH	51	0	1.0.4
+Filo 063 - Starscream1	SPH	41	0	1.0.4
+Filo 064 - V-1	SPH	35	0	1.10.1
+Filo 065 - AA F-12 Talon	SPH	43	0	1.12.5
+Filo 066 - A-10 Lightning	SPH	49	0	0.25.0
+Filo 067 - A-10 Thunderbolt II	SPH	80	0	1.9.1
+Filo 068 - Avio V	SPH	38	0	1.11.1
+Filo 069 - B-58	SPH	50	0	1.9.1
+Filo 070 - B-58 Passenger Cabin	SPH	49	0	1.9.1
+Filo 071 - B-58 Rocket	SPH	54	0	1.9.1
+Filo 072 - Chimera IIIC	SPH	37	0	1.11.0
+Filo 073 - Comet S	SPH	34	0	1.12.2
+Filo 074 - F-104 Starfighter	SPH	37	0	1.9.1
+Filo 075 - F-104 Starfighter w Droptanks	SPH	73	0	1.9.1
+Filo 076 - F-104S Starfighter	SPH	34	0	1.2.0
+Filo 077 - F-104S Starfighter LR	SPH	48	0	1.2.0
+Filo 078 - F-208 Star Ray	SPH	57	0	1.2.0
+Filo 079 - F-35A (minimal parts)	SPH	32	0	1.11.0
+Filo 080 - F-4 Phantom II	SPH	73	0	1.10.1
+Filo 081 - F-5 Tiger	SPH	38	0	1.11.0
+Filo 082 - F-5 Tiger II	SPH	51	0	1.12.2
+Filo 083 - F-84	SPH	35	0	1.9.1
+Filo 084 - F-84F	SPH	28	0	1.9.1
+Filo 085 - F-84F w Droppy Tanks	SPH	44	0	1.9.1
+Filo 086 - F-A-18F	SPH	66	0	1.9.1
+Filo 087 - F-A-18F Long Range	SPH	86	0	1.9.1
+Filo 088 - FA-18F Super Hornet	SPH	65	0	1.0.4
+Filo 089 - Flora Anne	SPH	28	0	1.12.2
+Filo 090 - GI DeltaX	SPH	36	0	1.0.4
+Filo 091 - GI-14 ''Mangle''	SPH	50	0	1.0.2
+Filo 092 - GI-14 Mangle II	SPH	48	0	1.11.0
+Filo 093 - GI-16 S	SPH	42	0	1.0.5
+Filo 094 - GI-16 SLR	SPH	58	0	1.0.5
+Filo 095 - GI-22s	SPH	33	0	1.9.1
+Filo 096 - GI-3 ''Griffin'' OUF	SPH	34	0	1.0.4
+Filo 097 - GI-4 Business Class	SPH	23	0	1.0.5
+Filo 098 - GI-4 Gryphon II	SPH	36	0	1.12.2
+Filo 099 - GI-43 Business Class	SPH	27	0	1.0.5
+Filo 100 - Jasper	SPH	39	0	1.11.0

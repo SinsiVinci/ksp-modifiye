@@ -1,0 +1,23 @@
+# Görevler · R22 ile başla
+
+**Aktif sahip yok.** Son sahip Codex, R21 kapandı. İlk görev K01. Ajan seçimi kullanıcıya ait. Aynı anda tek yazıcı. İş alırken bu satırı değiştir, gönderimin başarılı olduğunu doğrula. Bitirirken açık kalan ilk adımı ve çalışma dizinini bırak.
+
+## K01 · Öncelikli · DistantObject ayarının kaybolması
+R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
+
+## K02 · Kamera, beyaz iz ve fırlatma rampası
+R21/Ovin-Kamera10.png ve Lapat-Kamera10.png ile Lapat-Yakin.png karşılaştır. İz aralıklı. Aynı yerde motorlar kapalıyken sabit kamera ve farklı açıyla seri görüntü al. Efekt, çarpışma, ışık, araç ters dönmesi ve kamera mesafesini ayrı ayrı kontrol et. R21 başında ters açıdan sonra SpaceCenterBuildingCollider.OnMouseOver 1577 ve OnMouseExit 1 istisna. Korelasyon var, neden kesin değil. Yeni oturumda negatif açı kullanmadan tekrar say. Logları susturma.
+
+## K03 · Geçiş ve VRAM
+KSC → Ovin → Lapat → Bis → Dorau → Ovin → Lapat turunu aynı araç ve aynı ayarlarla karşılaştır. İlk yüklemede 15,16 GiB, Bis geçişinde 1598 ms kare. En az 30 dakika, 3 döngü hedefle. Toplam ve süreç VRAM ayrı. Windows boş RAM, ısınma, p99 kare süresi ve en kötü kareyi raporla. R19/Care.cs duraklama ve KSC temizliğini önce incele. Sık zorunlu GC ile takılma üretme. Görünür kaliteyi azaltmadan 13–15 GiB hedefi. Aynı noktada giderek büyüyen bellek ve düşük boş RAM varsa dur.
+
+## K04 · Yüzey ve halka
+Ovin-Kamera500 karesindeki kaya sınırını, Lapat'taki seyrek zemini, Bop ve Laythe çizgilerini 10/100/500/30000 m ve farklı ışıklarda karşılaştır. Parallax yükleme yarıçapı ile biyom dağılımını ayır. Nissee'de kısa medyan 29 FPS olduğundan tüm dünyalara tek yoğunluk uygulama. Dorau'nun düz halka yamasını gündüz, gece, yandan ve Bis'ten incele. Tüm halka gölgelerini kapatma.
+
+## K05 · Açılış, kapanış ve mod uyumu
+KSP.log ve Player.log üzerinde gerçek hata sayısını aşama başına karşılaştır. Singularity eksik anomalileri, _BumpMap, KspiGasifier, FreeIVA Cry-2300, Astrogator ve Interstellar aboneliklerini güncel durumda tekrar kontrol et. Geçmiş uyarı güncel hata kanıtı değildir. R19 yerel DLL özetlerini CKAN güncellemesi öncesi karşılaştır. Güvenli menüden çıkış ve yeniden açılışı doğrula.
+
+## K06 · Uzun dönem hedefleri
+Yeni biyom ve canlı çeşitliliği, Bop/Laythe çarpışma ve hasar regresyonu, 100 araç tasarımının fiilî uçuş durumu, koloni ve bilim işlevleri. Küçük otlardan geçiş, büyük kaya, buz ve ağaçlarla fiziksel temas. Kerbin faunasını değiştirme. R20 bölgesel varyantlar yeni model değildir. Asteroitler ayrı araştırma konusu. DLSS 5 doğrulanmış bir entegrasyon değil. Harici grafik bileşenlerinin eski izni yalnız ayrı kopya içindi.
+
+**Yayın beklemede.** Başarı ölçümü, kayıt bütünlüğü, geri alma ve kullanıcı onayı olmadan Samanyolu'na geçiş yok.

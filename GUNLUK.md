@@ -1,0 +1,22 @@
+# Gelişim geçmişi ve oturum günlüğü
+
+## 24–26 Aralık 2026 · İlk üç aşama
+- A, Epic İngilizce stok içerik manifestinden hesaplandı. 0 üçüncü taraf CKAN paketi, 358 parça kimliği ve 2811 GameData yolu. 2749 dosya hash eşleşti, 62 önizleme farklı. Aktif Epic klasörü temiz stok kabul edilmedi.
+- B, kullanıcının önceden geliştirdiği Volumetric. 102 paket, 1395 parça, 17484 yol. EVE, StockVolumetricClouds, Scatterer, Parallax, ReStock, Waterfall, MechJeb, gelişmiş güç, ısı ve itki altyapısı. Bunları sonraki ajanlar eklemiş gibi sayma.
+- C, o tarihteki Samanyolu. 148 paket, 1660 benzersiz parça, 24815 yol ve 100 filo tasarımı. Net 265 ek parça içinde StationPartsExpansionRedux 112, PlanetaryBaseInc 70 ve Benjee10_MMSEV 45. Filo sayısı uçuş sertifikası değildir. Stok A dosyalardan, B ve C ModuleManager önbelleğinden sayıldı. Kullanılabilir teknoloji sayısı farklı olabilir.
+- Eski Keşif ve Deney-01 deneylerinden sonra kullanıcı Deney-01'i ana oyun seçti. Daha önce ana sayılan Volumetric artık referans geçmişidir. Yeni çalışmalar yalnız Andromeda'da.
+
+## R13–R17
+Kariyer kopyası, EVA, takip merkezi, Mun ve normal çıkış testleri. R13 yerel DLL yamaları, BuildManager ve TSTMenu çalışmaları. R14–16 Parallax, ReStock, Planetside, MechJeb, Scatterer ve Astrogator korumaları. O dönemde derlenmeyen parçalar 8'den 1'e indi. R16 normal çıkışta yalnız beklenen yükleyici sonlandırması görüldü. R17 istasyon, iç mekân, RealWindows, arayüz, TextureReplacer yüzleri ve Promised Worlds sistemleri. İkinci gökyüzü çakışması için yerel ayarlar uygulandı. Tüm videoların eksiksiz taklidi doğrulanmadı.
+
+## R18–R19 · Andromeda
+R18 Parallax fizik ve 81 bölgesel varyant denemesi. İlk ölçümlerde Bop ve Laythe isabeti yoktu. R19 küçük bitkilerden geçiş ve iri nesnelerle temas ayrımı, Bop ve Laythe çarpışma deneyleri, Interstellar olay aboneliği müdahalesi ve AndromedaCare. Kurulu Interstellar.dll yerel R19/patched.dll ile eşleşiyor. Tüm sızıntıların bittiği çıkarılamaz. R19 öncesi ayarlarla güncel dosyaları karıştırma.
+
+## R20 · 27 Aralık
+81 eski tekrar çıkarıldı. 46 Kerbin dışı dünyaya 85 model yolundan 377 bölgesel tanım, 55 saldırı tanımı. Toplam 47 biyosfer, 484 yaşam tanımı. Küçük türlerde 8 kat, büyüklerde çoğunlukla 20–30 m hedef. Gerçek ölçüler değişiyor. 239 Parallax dağılım kuralı, bitkilerde hedef +%38, sert nesnelerde +%12–22, Nissee 0,64 çarpanı. Tekto 44 canlı/8 tür, Eve 41/12. Ovin ve Lapat doğrudan yerleştirmede zemin sorunu. Bis'te geçiş görüntüsü şüpheli.
+
+## R21 · 27 Aralık
+Dorau uyumluluğu, araçla kademeli iniş, dik kamera ve bellek ölçümü. Ayrıntı DURUM.md. Laboratuvar arşivlendi. Ana oyuna aktarılmadı.
+
+## Devir · Codex → sonraki ajan
+Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile karşılaştırıldığında 50 yeni, 4 eksik kimlik. DiRT, LunaCompat, LunaMultiplayer, ThroughTheEyesOfaKerbal eski listede olup güncel CKAN listesinde yok. Yeniden kurma talimatı değildir. Bu devir oturumunda oyun çalıştırılmadı. Sonraki adım K01, sahibi yok.

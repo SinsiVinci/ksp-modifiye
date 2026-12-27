@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/*.md
+!/veri/
+!/veri/*.tsv
+!/veri/*.csv

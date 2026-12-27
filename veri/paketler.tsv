@@ -1,0 +1,153 @@
+CKAN	Volumetric	Andromeda	Andromeda doğrudan bağımlılık kimlikleri
+4kSPExpanded		0.2.4.1	ToolbarController,ClickThroughBlocker
+AnimatedDecouplers	v1.5.0	v1.5.0	—
+ArtemisConstructionKit	1.4.0	1.4.0	ModuleManager,B9PartSwitch,AnimatedDecouplers,Benjee10-SharedAssets,HabTechProps,DeployableEngines,CommunityResourcePack,SimpleAdjustableFairings
+Astrogator	v1.0.2	v1.0.2	—
+B9PartSwitch	v2.21.0.4	v2.21.0.4	ModuleManager
+BackgroundResources	1:v0.18.0.0	1:v0.18.0.0	—
+Benjee10-SharedAssets	v0.3.0	v0.3.0	ModuleManager
+Benjee10Suits		v1.1.0	ModuleManager
+BetterBurnTime	1.10	1.10	ModuleManager
+BetterTimeWarpCont	2.3.14.1	2.3.14.2	ClickThroughBlocker,ToolbarController
+BlackrackVolumetricsV5Local		5.2026.08.23	—
+ClickThroughBlocker	1:2.1.10.22	1:2.1.10.23	ToolbarController,Harmony2
+CommunityCategoryKit	v112.0.1	v112.0.1	—
+CommunityPartsTitles	0.10.4	0.10.4	ModuleManager
+CommunityPartsTitlesExtrasCategory	0.10.4	0.10.4	ModuleManager
+CommunityResourcePack	v112.0.1	v112.0.1	—
+CommunityTechTree	1:3.4.5	1:3.4.5	ModuleManager
+CommunityTerrainTexturePack		1:1.0.5	—
+ContractConfigurator		v2.14.0.0	ModuleManager,Harmony2
+ContractConfigurator-AnomalySurveyor		2.1.0	ContractConfigurator,ModuleManager
+ContractConfigurator-CommNetRelays		v2.1.0	ModuleManager,ContractConfigurator
+ContractConfigurator-FieldResearch		1.2.2	ContractConfigurator,ModuleManager
+CryoEngines	1:2.0.8	1:2.0.8	B9PartSwitch,CommunityResourcePack,CryoTanks,DeployableEngines,ModuleManager
+CryoTanks	1.6.7	1.6.7	ModuleManager,CryoTanks-Core,B9PartSwitch,CommunityResourcePack,DynamicBatteryStorage
+CryoTanks-Core	1.6.7	1.6.7	CryoTanks
+CustomPreLaunchChecks		1.8.1.1	—
+DecouplerShroud	0.9.1.1	0.9.2	ModuleManager,SpaceTuxLibrary
+DeepFreeze	V1.32.0	V1.32.0	ModuleManager,REPOSoftTech-Agencies,CommunityResourcePack,BackgroundResources,ClickThroughBlocker,ToolbarController
+Deferred	1.3.5.0	1.3.5.0	Shabby
+DeployableEngines	1.3.1	1.3.1	—
+DiRT	1.10.0.0		—
+DistantObject	v2.2.1.6	v2.2.1.8	DistantObject-config,ModuleManager
+DistantObject-default	v2.2.1.6	v2.2.1.8	DistantObject
+DockingPortAlignmentIndicator	6.13.1.0	6.13.1.0	ModuleManager
+DynamicBatteryStorage	2:2.3.7.0	2:2.3.7.0	—
+EVAJetpackWaterfall	v1.1	v1.1	ModuleManager,Waterfall
+EngineLightRelit	1.6.3.4	1.6.3.4	ModuleManager,ToolbarController,ClickThroughBlocker
+FarFutureTechnologies	1.4.2	1.4.2	ModuleManager,B9PartSwitch,CommunityResourcePack,DeployableEngines,DynamicBatteryStorage,CryoTanks,SystemHeat,SpaceDust,Waterfall
+FillitUp	0.2.0.5	0.2.0.5	ToolbarController,ClickThroughBlocker,ButtonManager
+FilterExtensions	3.2.9.1	3.2.9.1	ModuleManager
+Firefly	1.0.6	1.0.6	ModuleManager,FireflyAPI
+FireflyAPI	1.0.0.0	1.0.0.0	—
+FreeIva	0.2.20.2	0.2.20.2	ModuleManager
+GroundBlastFx	1.1.0	1.1.0	—
+HUDReplacer		1.4.2	Harmony2
+HabTechProps	v0.2.0	v0.2.0	—
+HangerExtenderExtended	3.6.1	3.6.1	ToolbarController
+Harmony2	2.2.1.0	2.2.1.0	—
+HeatControl	0.6.2	0.6.2	ModuleManager,B9PartSwitch
+HideEmptyTechNodes	1.3.2	1.3.2	—
+InterstellarFuelSwitch	3.30.0	3.30.0	ModuleManager,InterstellarFuelSwitch-Core,CommunityTechTree,CommunityResourcePack,PatchManager
+InterstellarFuelSwitch-Core	3.30.0	3.30.0	ModuleManager,TweakScale-Redist
+InterstellarRedistributable	1.4	1.4	—
+InterstellarTechnologies	0.4.1	0.4.1	ModuleManager,FilterExtensions,TexturesUnlimited,CommunityTechTree,CommunityResourcePack,DecouplerShroud,EngineLightRelit,InterstellarFuelSwitch-Core,KerbalEngineerRedux,KSPInterstellarExtended,TweakScale,Waterfall
+JX2Antenna	2.0.5	2.0.5	ModuleManager
+KSCEnhanced		2.0.0	ModuleManager,KerbalKonstructs,StockalikeStructures,TundraSpaceCenter,OrdinaryKonstruction
+KSCExtended		3.0.3	KerbalKonstructs,TundraSpaceCenter,StockalikeStructures,ModuleManager
+KSP-Recall	v0.5.0.3	v0.5.0.3	ModuleManager
+KSPBurst	v1.7.4.11	v1.7.4.11	KSPBurst-Lite
+KSPBurst-Lite	v1.7.4.15	v1.7.4.15	Harmony2
+KSPCommunityFixes	v1.40.1	1:1.41.1	ModuleManager,Harmony2
+KSPInterstellarExtended	1.29.6	1.29.6	InterstellarRedistributable,InterstellarFuelSwitch-Core,TweakScale,ModuleManager,CommunityResourcePack,CommunityTechTree
+KSPTextureLoader	1.0.47	1.0.47	ModuleManager
+KerbalAlarmClock		1:3.14.2.7	ToolbarController,ClickThroughBlocker
+KerbalEngineerRedux	1.1.9.5	1.1.9.5	—
+KerbalFX-Core		0.8.1	ModuleManager
+KerbalFX-RoverDust		0.8.1	KerbalFX-Core
+KerbalJointReinforcementContinued	v3.8.7.0	v3.9.1.0	ModuleManager
+KerbalKonstructs		v1.12.3.0	CustomPreLaunchChecks
+KerbalPlanetaryBaseSystems		v1.6.16	ModuleManager,CommunityCategoryKit,CommunityResourcePack
+Kopernicus	2:release-1.12.1-257	2:release-1.12.1-257	KSPTextureLoader,ModuleManager,ModularFlightIntegrator,Harmony2
+KopernicusExpansionContinueder		Beta9.1.1	Kopernicus
+LithobrakeExplorationTechnologies	0.6.2	0.6.2	ModuleManager
+LunaCompat	0.1.0		—
+LunaMultiplayer	0.29.2		—
+MechJeb2	2.15.2.0	2.15.4.1	ModuleManager
+MicrobiologyExpansion		0.2.2	ModuleManager
+ModularFlightIntegrator	1.3.0.0	1.3.0.0	—
+ModuleManager	4.2.3	4.2.3	—
+NearFutureConstruction	1.3.3	1.3.3	B9PartSwitch,ModuleManager
+NearFutureElectrical	2.0.1	2.0.1	B9PartSwitch,CommunityResourcePack,NearFutureElectrical-Core,ModuleManager,DynamicBatteryStorage,SystemHeat
+NearFutureElectrical-Core	2.0.1	2.0.1	—
+NearFutureLaunchVehicles	2.2.2	2.2.2	ModuleManager,B9PartSwitch,DeployableEngines
+NearFutureProps		1:0.7.2	—
+NearFuturePropulsion	1.3.6	1.3.6	CommunityResourcePack,ModuleManager,B9PartSwitch
+OPMVolumetricsKesif		0.6.0	OuterPlanetsMod
+OrdinaryKonstruction		1:0.1.4c	ModuleManager,KerbalKonstructs
+OuterParallax		0.7.2	ModuleManager,Kopernicus,VertexMitchellNetravaliHeightMap,VertexHeightOblateAdvanced,ParallaxContinued
+OuterParallax-OPM		0.7.2	ModuleManager,Kopernicus,OuterParallax,OuterPlanetsMod
+OuterPlanetsMod		2:2.2.12	ModuleManager,Kopernicus,CommunityTerrainTexturePack
+ParallaxContinued	1.1.2	1.1.2	ModuleManager,Kopernicus,KSPBurst,ParallaxContinued-Terrain-Textures,ParallaxContinued-Scatter-Textures,ParallaxContinued-Planet-Textures
+ParallaxContinued-Planet-Textures	1.0.3	1.0.3	ModuleManager,ParallaxContinued
+ParallaxContinued-Scatter-Textures	1.1.1	1.1.1	ParallaxContinued
+ParallaxContinued-Terrain-Textures	1.1.1	1.1.1	ModuleManager,ParallaxContinued
+PatchManager	0.0.17.8	0.0.17.8	ToolbarController,ClickThroughBlocker
+PlanetShine	0.2.6.6	0.2.6.6	PlanetShine-Config
+PlanetShine-Config-Default	0.2.6.6	0.2.6.6	PlanetShine
+PlanetsideExplorationTechnologies		1.0.2	ModuleManager,B9PartSwitch,HabTechProps,Benjee10-SharedAssets
+PoodsDeepStarMap	v.1.3.0	v.1.3.0	ModuleManager,(TextureReplacer veya TextureReplacerReplaced veya SigmaReplacements-Skybox veya DiRT)
+PromisedWorldsCore		v2.0.5	Singularity,Kopernicus,ScaledDecorator,ModuleManager,KopernicusExpansion,VertexMitchellNetravaliHeightMap,VertexColorMapEmissive,VertexHeightOblateAdvanced,KSPCommunityFixes
+PromisedWorldsDebdeb		v2.0.5	ModuleManager,PromisedWorldsCore
+PromisedWorldsTuun		v2.0.5	ModuleManager,PromisedWorldsCore
+REPOSoftTech-Agencies	V1.5.9.0	V1.5.9.0	—
+RasterPropMonitor	1:v1.1.0.1	1:v1.1.0.1	ModuleManager,RasterPropMonitor-Core
+RasterPropMonitor-Core	1:v1.1.0.1	1:v1.1.0.1	ModuleManager
+ReStock	1.5.1	1.5.1	ModuleManager
+ReStockPBRLocal		0.0.6	—
+RealScaleBoosters	0.16	0.16	ModuleManager
+RealWindows		1.2.5.0	ModuleManager
+RealisticVolumetricAurorae	1.2.2	1.2.2	ModuleManager
+ResonantOrbitCalculator		0.0.8.1	ToolbarController,ClickThroughBlocker
+Reviva	1.0.2	1.0.2	B9PartSwitch,ModuleManager,(RasterPropMonitor-Core veya AvionicsSystems)
+SCANsat		v22.3	ModuleManager,KSPTextureLoader
+ScaledDecorator		1.3	—
+ScienceAlert	1.9.20.5	1.9.20.5	ToolbarController,ClickThroughBlocker
+Shabby	0.4.2	0.4.2	Harmony2
+Shaddy	v2.5	v2.5	ModuleManager
+SimpleAdjustableFairings	v1.12.0	v1.12.0	—
+SimpleRepaint	0.4.2	0.4.2	ModuleManager,B9PartSwitch
+Singularity		0.994	—
+SpaceDust	0.5.5	0.5.5	ModuleManager,B9PartSwitch
+SpacePotatoVolumetricsV5		V1.2	—
+SpaceTuxLibrary	0.0.9	0.0.10.1	—
+StationPartsExpansionRedux		2.0.11	ModuleManager,B9PartSwitch
+StationPartsExpansionRedux-IVAs		2.0.11	StationPartsExpansionRedux,NearFutureProps
+StockWaterfallEffects	0.8.0	0.8.0	B9PartSwitch,ModuleManager,Waterfall
+StockalikeStructures		0.0.12	ModuleManager,KerbalKonstructs
+SystemHeat	0.9.1	0.9.1	ModuleManager
+TUFX	1.1.1	1.1.1	ModuleManager,Shabby,ClickThroughBlocker,ToolbarController
+TUFXProfileVision	Vision	R1	TUFX
+TarsierSpaceTechnologyWithGalaxies	1:7.13	1:7.13	ModuleManager
+TextureReplacer		v4.5.3	—
+TexturesUnlimited	1.6.4.30	1.6.4.30	—
+ThroughTheEyesOfaKerbal	2.0.4.5		—
+Toolbar	1:1.8.1.2	1:1.8.1.2	ClickThroughBlocker
+ToolbarController	1:0.1.9.14	1:0.1.9.15	ClickThroughBlocker
+Trajectories	v2.4.5.4	v2.4.5.6	ModuleManager,ToolbarController,SpaceTuxLibrary
+TundraSpaceCenter		2.0.2	ModuleManager,KerbalKonstructs
+TweakScale	v2.4.8.9	v2.4.8.9	TweakScale-Redist,ModuleManager,KSP-Recall
+TweakScale-Redist	v2.4.8.9	v2.4.8.9	—
+TweakScaleCompanion	2026.3.21.4	2026.3.21.4	TweakScale,ModuleManager
+VertexColorMapEmissive		v1.1.1	ModuleManager,Kopernicus
+VertexHeightOblateAdvanced		1.1.4	ModuleManager,Kopernicus
+VertexMitchellNetravaliHeightMap		0.3	Kopernicus
+VolumetricExplosionFX		1.1.1	—
+VolumetricSmoke		0.2.0	—
+VolumetricVaporCones		1.0.1	ModuleManager,B9PartSwitch,Waterfall
+Waterfall	0.11.0	0.11.0	ModuleManager
+WaterfallRestock	0.2.3	0.2.3	ModuleManager,Waterfall,ReStock
+WaypointManager		2.8.5.2	ToolbarController,ClickThroughBlocker,SpaceTuxLibrary
+Xenobiology		0.2.1	ModuleManager
+ZTheme		v1.2.2	ModuleManager,HUDReplacer
