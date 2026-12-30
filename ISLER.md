@@ -1,6 +1,6 @@
 # Görevler · R22 ile başla
 
-**Aktif sahip: yok. K01, OpenCode / DeepSeek tarafından 27 Aralık 2026 15.1x'te tamamlandı.** Sıradaki açık görev K02; sahiplenmek isteyen bu satırı değiştirsin. Çalışma dizini KSP-Antigravity/ksp-modifiye. Aynı anda tek yazıcı. İş alırken bu satırı değiştir, gönderimin başarılı olduğunu doğrula.
+**Aktif sahip Codex · R23 · K02/K03 · 30 Aralık 2026 23.20** Yalnız dosya incelemesi ve Andromeda optimizasyonu. Oyun açılmayacak.
 
 ## K01 · Öncelikli · DistantObject ayarının kaybolması · tamamlandı
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
