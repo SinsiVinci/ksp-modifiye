@@ -37,3 +37,6 @@ Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile ka
 - İki temiz kapanış: oturum 2 (PID 21264, 15:11:13-15:12:02) ve oturum 3 (PID 21544, 15:13:58-15:14:48). Her ikisinde kaynak 15 dosya, 8 sfs ve Settings.cfg 19061cfe... hash farkı sıfır; watcher 15:09 sonrası R19-Test olayı yazmadı.
 - R22Probe.dll Andromeda/GameData/R22Probe'dan çıkarıldı (ADC6F774... R22/R22Probe.dll ile aynı); R22-Lab R22/Lab-after altına taşındı. CKAN ve watcher kapatıldı; süreç kalmadı.
 - Gelecek kopya kayıtlar için kural TEST.md'ye eklendi: kopyanın tüm sfs dosyalarındaki Title klasör adıyla aynı olmalı. K01 kapandı, sıradaki açık görev K02.
+
+## R23 · 30 Aralık · Codex
+DeepSeek R22 sonrası dosya incelemesi. R21 aktarımı doğrulandı. FreeIVA ve kamera koruması ile Gurdamma ortak maske yaması Andromeda içine kuruldu. 24 birim kontrolü geçti. Oyun açılmadı. K02/K03 açık. R23/Rapor.md ve DURUM.md sonuna bak.
