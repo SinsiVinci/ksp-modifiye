@@ -1,4 +1,4 @@
-# Güncel durum · R22 K01 sonrası
+# Güncel durum · R27 dosya kontrolü tamam, oyun testi bekliyor
 
 Oyun testleri sona erdi. Devir sırasında yeni oyun başlatılmadı. Canlı süreç, CKAN seçimi ve kayıt zamanı her oturumda yeniden saptanır. Eski raporlardaki PID, klasör seçimi veya yetkilendirme geçerli sayılmaz.
 
@@ -75,3 +75,28 @@ Andromeda GameData içine eklenen iki dosya:
 R26/Profile.cs gerçek oyun referanslarıyla derlendi. Test.cs ve StubProfile.cs ile 100 sentetik yaşam döngüsü geçti. Harmony gerçek çalışma testi yapılmadı. KSP, CKAN ve diğer uygulamalar açılmadı. Samanyolu ve kayıtlar değişmedi. 15 seçili dosyanın hash kontrolü geçti. Geri alma için KSP kapalıyken yalnız iki R26 dosyasını hash eşleşmesi sonrası GameData dışına taşı.
 
 Kullanıcı izin verdiğinde Andromeda laboratuvarında K01 Title kuralı ile başla. Üç hızlı yeniden yüklemede evaScience, evaReport ve crewReport ile normal bilim toplama ve profil geri dönüşünü denetle. [R26Profile] ready beklenir. R25/check.py ardından R26/check.py --live-log ile 16 dışlama, 5 yönlendirme ve yeni önbelleği kontrol et. Eski günlük ve önbellek özellikle reddediliyor. VAB içinde beş tankın yüzeyleri ve dört kaporta çeşidini incele. Bellek ve FPS kazanımı henüz bilinmiyor. Jool halka gölgeleri, RVA ve V4/V5 ayrımı açık.
+
+## R27 · Andromeda bellek ve yükleme düzeltmeleri · 31 Aralık 2026
+
+Yalnız dosya çalışması. Son oyun günlüğü önceki sürüme ait. R23–R27 birlikte oyunda doğrulanmadı. Samanyolu ve kayıtlar kapsam dışında. Yedi yeni dosyanın yolları ve SHA256 değerleri yerel R27/install.tsv ve depoda veri/yerel-yamalar.tsv içinde.
+
+### Doku yükleme
+
+ReStock üç listede 33 DDS için GameDatabase ön yüklemesini atlayacak şekilde ayarlandı. Bir yeni DDS dahil net aday 283.819.440 bayt (270,67 MiB). Bu sayı dosya uzunluklarından gelir. Ekran kartında, RAM'de veya diskte ölçülmüş kazanç yok. Kaynak doku silinmedi, çözünürlük ve efekt ayarı değişmedi.
+
+- Bis anıtının modeli KSP/Emissive/Diffuse ile Bis_MonumentDIFF arıyor. Günlükte eksik. MAIN aynı içerikle DIFF adına kopyalandı. Bu eşleşme model ve dosya adlarından çıkarım. MAIN, GLOSS ve BUMP ön yüklemeleri dışlandı. EMISS korunuyor. Net 89.478.768 bayt. Diskte yeni kopya 44.739.384 bayt. Yüzey ve gece ışığını 4,6751 / 167,7366 yakınında kontrol et.
+- Merbel'in 15 kaya dokusu 159.385.872 bayt. Önbellekte yalnız Parallax kaya ayarlarında kullanılıyor. Modelde adları yok. R19/first.log içinde 10 bağımsız yükleme izi var. [Parallax yüklemesi](https://github.com/Gameslinx/Parallax-Continued/blob/fc568d295dcb8f5fb1323fd59caac586b93ef3dc/Mod%20Source/Parallax/Scatter%20System/ScatterRenderer.cs) dosya yolunu [KSPTextureLoader](https://github.com/Phantomical/KSPTextureLoader/blob/5eacda8e60e6c0d60a94bf3651ba44abbc2d649b/src/KSPTextureLoader/TextureLoader_Texture.cs) ile açıyor. Asıl dosyalar yerinde. Uçuşta renk, normal ve parlama katmanlarını ayrıca kontrol et.
+- Interstellar'ın MhTank4, MhRadialTank1, MhEngine1, MhEngine4, MagneticNozzle1 klasörlerinde 15 harita, 34.954.800 bayt. İsimler model, WarpPlugin ayarları, Interstellar.dll dizeleri ve ortak önbellekte bulunmadı. Modellerin istediği son dokuların eski yüklemesi ayrıca doğrulandı. VAB'da kontrol et.
+- Doku yükleyicisinin asenkron geçici bellek eşiği 1536 MiB. Varsayılan sistem belleğinin yaklaşık onda biri, bu bilgisayarda tahminen 3190 MiB. [Yapılandırma](https://github.com/Phantomical/KSPTextureLoader/blob/5eacda8e60e6c0d60a94bf3651ba44abbc2d649b/src/KSPTextureLoader/Config.cs) ve [bellek yönetimi](https://github.com/Phantomical/KSPTextureLoader/blob/5eacda8e60e6c0d60a94bf3651ba44abbc2d649b/src/KSPTextureLoader/Utils/AllocatorUtil.cs). Eşik aşılmıyorsa etkisi olmayabilir. Tamponlar, son dokular ve oyunun diğer harcamaları kapsam dışında. Yükleme uzayabilir.
+
+### Olaylar ve parçalar
+
+Önceki günlükte kapanmış bileşenlerle ilgili 347 uyarı var. Aynı nesne tekrar sayılabilir. TarsierSpaceTech 228, Planetside 32, NearFutureElectrical iki bileşen için 32'şer, TweakScale 23. Tarsier OnDestroy içinde tekrar Add çağırıyor. TweakScale kaldırma kodu Destroy isimli yöntemde. R27EventCare.dll sadece Andromeda'da, sahne arayüzü hazır olunca iki saniye sonra üç olayda artık yaşamayan beş bileşen türünün tekli bildirimlerini kaldırmayı dener. Oyun ve mod derleme kimliği, tür, yöntem ve etkin bildirim kontrolü var. Mod DLL'leri korunuyor. 20 yapay nesne kontrolü geçti. Eski uyarılar yine kapanış sırasında görülebilir. Sonraki geçişte birikimi kontrol et.
+
+KspiAirborneLaser ve kspieIXSLaser modellerinde LaserPowerAnim ve LaserRotate360Anim yok. Eski sürükleme hesabında toplam sekiz başarısız çağrı kaydı var. zzz_R27_Lasers.cfg sadece orijinal mesh ve MODEL değişikliği yokken dört eşleşmeyi kaldırıyor. LaserTransmitter her iki klibi içeriyor ve aynı kaldı. VAB'da güç iletimi, eylem grupları, parça geçişi ve sürükleme değerlerini test et.
+
+### Doğrulama ve geri alma
+
+R27/check_all.py eski önbellekte kaynakları ve dosya özetlerini denetledi. R27/run-tests.ps1 sahte olay testi. Oyun açma izni geldikten sonra kopya kayıt için K01 başlık kuralını uygula. CKAN Andromeda ile testten sonra R27 klasöründe python check_all.py --live-log çalıştır. Eski günlük reddedilmeli. R27EventCare ready ve kaldırma sayılarını, Tarsier ayarlarını, reaktör ve kondansatör arayüzünü, editörde varyant değiştirmeyi kontrol et. K03 karşılaştırmasında aynı sahnede süreç VRAM, sistem VRAM, özel RAM, boş RAM, açılış süresi ve p99 kare süresini ayrı kaydet. Önceki sıcak noktalar Bis geçişi ve rampa. Onaysız aktarım yok.
+
+Geri alma için KSP kapalıyken yerel R27 klasöründe python deploy.py --dry-run ile yedi yolu ve özetleri kontrol et. python deploy.py --rollback sadece bu yedi yeni dosyayı R27/reverted altına taşır. Mod güncellemesinden sonra dosya kimliği değişirse işlem durur. Eski günlükler ve kurulum yardımcıları tarihsel kanıt. Tekrar kurulum komutu olarak kullanma.

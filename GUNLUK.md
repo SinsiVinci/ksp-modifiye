@@ -59,3 +59,6 @@ Codex tek geliştirici olarak Helium'a devrediyor. R25 sahiplenilmedi. Önce HEL
 
 ## R26 · Codex · 31 Aralık
 Helium yerel teslimi kurtarıldı. Çevrimdışı ScienceAlert yaşam döngüsü koruması ve dört ek doku dışlaması uygulandı. R26/Rapor.md ve DURUM.md son bölümüne bak. Oyun açılmadı.
+
+## R27 · Codex · 31 Aralık 2026 · K03 ve K05
+Başlangıç 3b0c999, sahiplik 1955420. Andromeda üzerinde 7 ek dosya. Hedef ön yükleme ve kapanmış bileşenlerin tutulması. Eski günlükte 347 tekrarlanabilir uyarı ve iki lazerde 8 başarısız animasyon çağrısı. Çevrimdışı 20 senaryo kontrolü, 22 yama özeti ve 33 dışlama doğrulandı. Yeni canlı ölçüm yok. KSP ve CKAN açılmadı, kayıt okunmadı, geçici oyun süreci yok. Samanyolu kapsam dışı. Kanıtlar ve geri alma R27/Rapor.md, R27/install.tsv ve DURUM.md sonunda. Kullanıcı açılışa izin verdiğinde K01 başlık kuralı, K03 performans turu ve K05 görsel/işlev denetimi yapılmalı. Eski günlük canlı denetimde reddedildi.
