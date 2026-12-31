@@ -15,3 +15,4 @@ Yollar yerel KSP-Antigravity köküne göredir. GitHub belgelerle çalışma ba�
 - [Yama özetleri](veri/yerel-yamalar.tsv) Andromeda GameData içindeki seçili dosyaların devir anı SHA256 değerleri. İmza veya güvenlik garantisi değildir.
 - [R21 ölçümleri](veri/R21.csv) MiB cinsinden ayrı süreç ve sistem ölçümleri. 1024 MiB = 1 GiB. Görüntü serisindeki anlık FPS değerleri yerel bench.txt ile ilişkilidir. İlk Dorau-Halka karesi yanlış açı nedeniyle galeride yer almadı.
 - [R22 ölçümleri](veri/R22.csv) K01 kaynak dosya, sfs ve yedek hash farkı sayıları. Yeniden üretim, geri yükleme ve iki temiz kapanış satırları. Laboratuvar kopya başlık düzeltmesi ve ayrıntı yerel R22/Rapor.md'dedir.
+- [R25 ölçümleri](veri/R25.tsv) R25 çevrimdışı denetim, hata sayıları, yama boyutları ve kayıpsız tekilleştirme metrikleri. Ayrıntı yerel R25/Rapor.md ve R25/check.py'dedir.
