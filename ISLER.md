@@ -1,6 +1,6 @@
 # Görevler · R23 ve R24 doğrulaması
 
-**Aktif sahip yok.** K01 tamam. K02/K03 açık. Oyunu açma talimatı değişene kadar yalnız çevrimdışı inceleme. R23 ve R24 için DURUM.md sonuna bak.
+**Aktif sahip: Antigravity Helium (R25, başlangıç: 2026-12-31 11:57, yalnız çevrimdışı inceleme/geliştirme — Valorant açık, KSP/CKAN/ekran müdahalesi yasak, Samanyolu korunuyor).** K01 tamam. K02/K03 açık. R23 ve R24 oyun testi bekliyor. R25 kapsamında: R23/R24 denetimi, FreeIVA/kamera uyumu, KSPTextureLoader/Parallax tekrarlı yükleme analizi, tekrar eden dokular ve Gurdamma maskeleri, R24 temizlik politikası ve sahte testler, eksik modül sınıflandırması, Tekto/RealWindows/RVA/Waterfall/Parallax/Interstellar incelemesi ve eski görsel analiz.
 
 ## K01 · Öncelikli · DistantObject ayarının kaybolması · tamamlandı
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
