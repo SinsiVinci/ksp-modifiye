@@ -56,3 +56,6 @@ Codex tek geliştirici olarak Helium'a devrediyor. R25 sahiplenilmedi. Önce HEL
 - Doğrulanan / belirsiz: Derleme, sahte testler, SHA-256 eşleşmeleri ve statik IL doğrulandı. Oyun içi Harmony bağlanması, FreeIva sıfır NRE, `[Restock] Removing` (özellikle 2 `.tga`), `ConfigCache` 5 yönlendirme, FPS ve gerçek VRAM/RAM kazancı henüz ölçülmedi. Pasif adaylar: `PromisedWorlds` V4/Redux, `Jool` halkası, `Tekto` `DEBUG_SetEveryFrame`, `VolumetricSmoke` `vapor=true` beyaz iz hipotezi, `ScienceAlert` 3x NRE, `RVA` `scale 1.00`, `RealWindows`, `Squad/Spaces` 32 MiB.
 - Kayıt/süreç temizliği: Kayıt dosyalarına dokunulmadı. Geçici oyun eklentisi bırakılmadı. KSP/CKAN başlatılmadı; Valorant süreçlerine dokunulmadı.
 - Sıradaki ilk güvenli adım: Kullanıcı izin verdiğinde K01 kuralına uyan yeni kayıt kopyasıyla CKAN üzerinden yalnız Andromeda açılır, `R25/measure.ps1` çalıştırılır, KSC→Mun/Kerbin SOI→IVA/EVA→takip merkezi→duraklatma→`nflv-fueltank-5-1` VAB görseli kontrol edilir ve `R25/check.py`, `R23/check.py`, `R24/check.py` ile kabul ölçütleri doğrulanır.
+
+## R26 · Codex · 31 Aralık
+Helium yerel teslimi kurtarıldı. Çevrimdışı ScienceAlert yaşam döngüsü koruması ve dört ek doku dışlaması uygulandı. R26/Rapor.md ve DURUM.md son bölümüne bak. Oyun açılmadı.
