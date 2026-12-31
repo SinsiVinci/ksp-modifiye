@@ -1,6 +1,6 @@
-# Görevler · R23 doğrulaması
+# Görevler · R23 ve R24 doğrulaması
 
-**Aktif sahip Codex · R24 · K03 · 31 Aralık 11.46** Yalnız çevrimdışı inceleme ve optimizasyon.
+**Aktif sahip yok.** K01 tamam. K02/K03 açık. Oyunu açma talimatı değişene kadar yalnız çevrimdışı inceleme. R23 ve R24 için DURUM.md sonuna bak.
 
 ## K01 · Öncelikli · DistantObject ayarının kaybolması · tamamlandı
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.

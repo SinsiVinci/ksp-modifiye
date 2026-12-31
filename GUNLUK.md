@@ -40,3 +40,6 @@ Boş GitHub deposu kuruldu. Andromeda CKAN kayıt defterinde 148 paket. B ile ka
 
 ## R23 · 30 Aralık · Codex
 DeepSeek R22 sonrası dosya incelemesi. R21 aktarımı doğrulandı. FreeIVA ve kamera koruması ile Gurdamma ortak maske yaması Andromeda içine kuruldu. 24 birim kontrolü geçti. Oyun açılmadı. K02/K03 açık. R23/Rapor.md ve DURUM.md sonuna bak.
+
+## R24 · Codex · 31 Aralık
+Yalnız dosya çalışması. AndromedaCare zamanlaması ve isteğe bağlı parça koşulu uygulandı. Geri alma ve ölçüm R24/Rapor.md içinde. R23 ve R24 oyun testi bekliyor. K02/K03 açık.
