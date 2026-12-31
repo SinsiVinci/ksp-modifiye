@@ -1,4 +1,4 @@
-# Güncel durum · R27 dosya kontrolü tamam, oyun testi bekliyor
+# Güncel durum · R29 dosya kontrolü tamam, oyun testi bekliyor
 
 Oyun testleri sona erdi. Devir sırasında yeni oyun başlatılmadı. Canlı süreç, CKAN seçimi ve kayıt zamanı her oturumda yeniden saptanır. Eski raporlardaki PID, klasör seçimi veya yetkilendirme geçerli sayılmaz.
 
@@ -104,3 +104,15 @@ Geri alma için KSP kapalıyken yerel R27 klasöründe python deploy.py --dry-ru
 ## R28 · Codex · K03 · 31 Aralık 2026 · 49f1032 sonrası
 
 Andromeda GameData/zz_R28_Orion.restockblacklist eklendi. Önceki günlükte yüklenmiş 10 Orion DDS için model, ayar ve ortak önbellekte ad bulunmadı. Net 22.371.168 bayt ön yükleme adayı. DCSS 5m için sekiz doku dahil dört boya seçeneğinin yolları korunuyor. ClickThroughBlocker ve TUFX kalıcı, FilterExtensions kendi aboneliğini kaldırıyor. Bu üç adayda yeni sızıntı doğrulanmadı. KSP açılmadı, kayıt ve ana oyun kapsam dışında. RAM, VRAM ve kare süresi ölçülmedi. R28/check.py geçti. İzin sonrası yeni günlükle python check.py --live-log ve VAB içinde Centaur ile Delta IV renk, parlama ve normal haritalarını denetle. Geri almak için oyun kapalıyken yalnız bu listeyi özeti eşleşirse GameData dışına taşı.
+
+## R29 · K03 · 31 Aralık 2026 · Codex
+
+Sadece Andromeda/GameData/R29Models.dll eklendi. Oyun, CKAN ve kayıtlar açılmadı. Deney-01 kapsam dışında. Bu sürüm henüz canlı doğrulanmadı.
+
+Kurulu GameDatabase.GetModel aramadan sonra Instantiate çağırıyor. GetModelPrefab aynı listede aynı adlı modeli kopyalamadan döndürüyor. Parallax.ConfigLoader.PerformAdditionalOperations üç modelin varlığını denetliyor. Scatter.CalculateSqrLargestBound sadece tepe noktalarını okuyor. ScatterRenderer.Prerequisites üç ayrıntı düzeyinde de önce modeli kopyalayıp mesh alıyor, ardından ikinci bir mesh kopyası oluşturuyor. Renderer kapanırken son kopyaları temizliyor. İlk model kopyalarının bu yöntemlerde açıkça temizlendiğini göremedik. Kalıcı sızıntı miktarı bilinmiyor.
+
+R29Models, yalnız kurulu oyun ve Parallax derleme kimliklerinde bu üç yöntemin 3+1+3 çağrısını Harmony ile bellekte değiştirir. Modeli doğrudan okur ve gereken dört yerde sharedMesh kullanır. Render için üç ayrı Instantiate ve Destroy aynen korunur. Ana model üzerinde yazma veya silme yok. Menzil, yoğunluk, malzeme ve doku ayarları aynı. Mevcut önbellekte 40 gök cisminde 428 Scatter tanımı var. Bu rakam gerçek çağrı veya tasarruf ölçümü değildir. Kaynak karşılaştırması [ScatterRenderer](https://github.com/Gameslinx/Parallax-Continued/blob/fc568d295dcb8f5fb1323fd59caac586b93ef3dc/Mod%20Source/Parallax/Scatter%20System/ScatterRenderer.cs) ve kurulu DLL incelemesi R29/il.ps1.
+
+R29/Mock.cs ile 28 sentetik denetim geçti. R29/check.py R27 ile R28 kontrollerini doğru klasörde çalıştırır. Önceki günlük yeni test sayılmaz. İzin sonrası CKAN Andromeda açılışında R29/check.py --live-log ile üç eşleşmeyi doğrula. K01 başlık kuralıyla ayrı kopyada K03 rotasını tekrarla. Lapat, Ovin, Bis ve Merbel'de model, gölge, çarpışma, yakın ve uzak geçişleri karşılaştır. Aynı araç ve kamera ile süreç RAM, VRAM ve kare sürelerini yaz. Geri almak için KSP kapalıyken R29/install.tsv hashini doğrula ve sadece R29Models.dll dosyasını GameData dışına taşı.
+
+R29/count.py 71 atmosfer kaydında 19 farklı tanım, 52 birebir tekrar ve 73.554 bayt tekrarlı metin buldu. Bunun 52 ayrı GPU tahsisi olduğu gösterilmedi. V4 ve V5 bulut katmanlarının içerikleri de farklı. Her iki grup korundu.

@@ -66,3 +66,6 @@ Başlangıç 3b0c999, sahiplik 1955420. Andromeda üzerinde 7 ek dosya. Hedef ö
 ## R28 · Codex · K03 · 31 Aralık 2026 · 49f1032 sonrası
 
 Andromeda GameData/zz_R28_Orion.restockblacklist eklendi. Önceki günlükte yüklenmiş 10 Orion DDS için model, ayar ve ortak önbellekte ad bulunmadı. Net 22.371.168 bayt ön yükleme adayı. DCSS 5m için sekiz doku dahil dört boya seçeneğinin yolları korunuyor. ClickThroughBlocker ve TUFX kalıcı, FilterExtensions kendi aboneliğini kaldırıyor. Bu üç adayda yeni sızıntı doğrulanmadı. KSP açılmadı, kayıt ve ana oyun kapsam dışında. RAM, VRAM ve kare süresi ölçülmedi. R28/check.py geçti. İzin sonrası yeni günlükle python check.py --live-log ve VAB içinde Centaur ile Delta IV renk, parlama ve normal haritalarını denetle. Geri almak için oyun kapalıyken yalnız bu listeyi özeti eşleşirse GameData dışına taşı.
+
+## R29 · 31 Aralık 2026 · Codex · K03 · 1f85bf5 sonrası
+Yalnız Andromeda R29Models.dll eklendi. Parallax model kopyaları için yedi çağrı hedeflendi. 28 sentetik denetim geçti. Oyun ve kayıtlar açılmadı. Canlı bellek etkisi belirsiz. Geri alma ve ilk izinli test R29/Rapor.md ve DURUM.md sonunda.
