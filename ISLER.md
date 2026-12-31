@@ -1,6 +1,6 @@
 # Görevler · R23 ve R24 doğrulaması
 
-**Aktif sahip yok (R25 çevrimdışı tamamlandı: 2026-12-31, Antigravity Helium).** K01 tamam. K02/K03 açık. R23, R24 ve R25 değişiklikleri Andromeda içine kuruldu ve çevrimdışı doğrulandı; canlı CKAN/KSP testi kullanıcı izni bekliyor. Pasif adaylar (`PromisedWorlds` V4/Redux, `Jool` halkası, `Tekto` `DEBUG_SetEveryFrame`, `VolumetricSmoke` beyaz iz hipotezi, `ScienceAlert` 3x NRE, `RVA` `scale 1.00`, `Squad/Spaces` 32 MiB) `R25/Rapor.md` ve `DURUM.md` sonunda.
+**Aktif sahip Codex · R26 · 31 Aralık 12.24** R25 denetimi ve çevrimdışı performans çalışması. Oyun açılmayacak.
 
 ## K01 · Öncelikli · DistantObject ayarının kaybolması · tamamlandı
 R20 ve R21 sonunda Andromeda/saves/R19-Test/AddOns/DistantObject/Settings.cfg eksildi. Her iki sefer yedekle eşlendi. Kayıt kaybı olduğuna dair kanıt yok. Önce oyunu açmadan R20 ve R21 loglarını, DistantObject sürümünü ve yapılandırma geçişini incele. Aynı dosyanın oyun açılışı, menü, kopya kaydın açılışı, sahne değişimi ve kapanıştaki varlığını ölç. Kullanıcının kaydı üzerinde deney yapma. Yeni laboratuvar kopyasında yalıtılmış biçimde yeniden üret. Başarı iki kapanışta kaynak dosyaların ve tüm sfs dosyalarının hash farkı sıfır. Bir modu toptan kaldırma.
