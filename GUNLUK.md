@@ -72,3 +72,6 @@ Yalnız Andromeda R29Models.dll eklendi. Parallax model kopyaları için yedi ç
 
 ## R30 · 31 Aralık 2026 · Codex · K03 · 6625dc6 sonrası
 Andromeda R30Reuse.dll eklendi. FreeIVA, Kopernicus ve Atmosphere geçici dizi tekrarları hedeflendi. 66 sentetik kontrol geçti. Oyun, CKAN ve kayıtlar açılmadı. Canlı ölçüm yok. Geri alma ve ilk izinli test R30/Rapor.md ve DURUM.md sonunda.
+
+## R31 · 31 Aralık 2026 · Codex · K03/K05 · 590a675 sonrası
+Andromeda bulut ve su altı kaynak temizliği, üç dünyanın ışık dokusu yolu ve üç ön yükleme dışlaması. 9 sentetik kontrol. Oyun ve kayıtlar açılmadı. Canlı ölçüm yok. Dosyalar, geri alma ve ilk izinli test R31/Rapor.md ve DURUM.md sonunda.

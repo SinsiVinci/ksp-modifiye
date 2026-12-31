@@ -1,4 +1,4 @@
-# Güncel durum · R30 dosya kontrolü tamam, oyun testi bekliyor
+# Güncel durum · R31 dosya kontrolü tamam, oyun testi bekliyor
 
 Oyun testleri sona erdi. Devir sırasında yeni oyun başlatılmadı. Canlı süreç, CKAN seçimi ve kayıt zamanı her oturumda yeniden saptanır. Eski raporlardaki PID, klasör seçimi veya yetkilendirme geçerli sayılmaz.
 
@@ -127,3 +127,12 @@ Andromeda GameData içine yalnız R30Reuse.dll eklendi. KSP ve CKAN açılmadı.
 - Harmony yamaları Andromeda yoluna, oyun ve mod derleme kimliklerine bağlı. Kod akışı değişirse yöntem atlanabilir. Orijinal DLL'ler yerinde. R30/details.txt kurulu sürümün inceleme çıktısı. Test.cs ve Stubs.cs ile 66 sentetik kontrol geçti. Dinamik yöntemlerde kısa örnek komut dizileri kullanıldı. Oyun motoru veya gerçek Harmony oturumu test edilmedi.
 - R30/check.py önceki testleri de çağırır. KSP kapalıyken geri alma için R30/install.tsv ile özeti karşılaştırıp yalnız R30Reuse.dll dosyasını GameData dışına taşı. Önceki raporlardaki sayılar kontrol çıktısı, yeni kazanç olarak toplama.
 - Kullanıcı izin verdiğinde K01 başlık kuralına uygun kopya ve CKAN Andromeda ile aç. R30/check.py --live-log dört kanca işaretini arar. İşaretler gerçek performans kanıtı değildir. İlk açılışta gezegen geometri önbelleği ve yükleme hataları, kabinde kapı ve geçişler, Kerbin ve Lapat bulutları, K03 sahne turunda özel RAM ile p99 kare süresi karşılaştırılmalı. Özellikle InvalidProgramException ve Harmony hatası denetlenmeli.
+
+## R31 · K03 / K05 · Codex · 31 Aralık 2026
+
+Sadece Andromeda GameData altında üç ek dosya. KSP ve CKAN açılmadı. Kayıtlara ve Deney-01'e erişilmedi. Yeni VRAM ölçümü yok. Yerel R31/il.txt ve refs.ps1 ile kurulu sürümlerin kaynak sahipliği incelendi.
+
+- R31Lifetime.dll yalnız Andromeda ve denetlenen mod derlemelerinde çalışır. Atmosphere.CloudsRaymarchedVolume.Remove iki özel 3B RenderTexture alanını açıkça bırakmıyor. Katman kaldırıldıktan ve volumeHolder boşaldıktan sonra baseNoiseRT ve curlNoiseRT için gecikmeli Destroy çağrılır. O anda aktif çizim hedefi atlanır. Scatterer su altı efektleri kendi materyallerini ve dokularını oluşturuyor. İki OnDestroy sonrasında özel efekt kaynakları bırakılır. Maske komut tamponu yalnız bağlantı koptuysa serbest bırakılır. Kaynakların Unity tarafından zaten toplanıp toplanmadığı ve sahne geçişi etkisi belirsiz. Tests.cs ile dokuz sentetik kontrol geçti.
+- zzz_R31_Ocean.cfg yanlış yola sahip Gurdamma, Merbel ve Puf için toplam 12 ayar kaydını kurulu StockScattererConfigs/Planets/Caustics.png dosyasına yönlendirir. Eve'nin boş yolu korunur. Etkinleşen efektlerin kendi maliyeti olabilir.
+- zz_R31_Artwork.restockblacklist iki MagneticNozzle1 ve bir RCSTankSM500 PNG ön yüklemesini hedefler. Adları WarpPlugin modellerinde, ayarlarında, DLL dizelerinde ve ortak önbellekte bulunmadı. Üçü önceki günlükte Load Cached PNG Texture satırlarında mevcut. Piksel başına dört baytla 36 MiB ham boyut, gerçek GPU tüketimi bilinmiyor. Dosyalar yerinde.
+- R31/check.py önceki zinciri denetler. Geri alma için KSP kapalıyken R31/install.tsv özetlerini karşılaştır, yalnız bu üç dosyayı GameData dışına taşı. Oyun izni geldiğinde CKAN Andromeda ve K01 kopya kayıt kuralı. Yeni günlük ile R31/check.py --live-log ve görsel kontrol gerekli. VAB'da motor ve RCS tankı, sulak dünyalarda su altı ışığı, bulutlar, harita ve tekrar uçuşlar kontrol edilmeli. K03 ile aynı sahne ve yükseklikte tekrarlı süreç VRAM, sistem VRAM, p99 ve eksik doku hatalarını ölç. Yama işaretleri görsel ve bellek doğrulaması yerine geçmez.
