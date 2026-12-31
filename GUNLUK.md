@@ -75,3 +75,6 @@ Andromeda R30Reuse.dll eklendi. FreeIVA, Kopernicus ve Atmosphere geçici dizi t
 
 ## R31 · 31 Aralık 2026 · Codex · K03/K05 · 590a675 sonrası
 Andromeda bulut ve su altı kaynak temizliği, üç dünyanın ışık dokusu yolu ve üç ön yükleme dışlaması. 9 sentetik kontrol. Oyun ve kayıtlar açılmadı. Canlı ölçüm yok. Dosyalar, geri alma ve ilk izinli test R31/Rapor.md ve DURUM.md sonunda.
+
+## R32 · 31 Aralık 2026 · Codex · K03 · 631f405 sonrası
+Altı Scatterer ön yüklemesi için tek Andromeda listesi. Gerçek önbellek dosyalarıyla çevrimdışı karşılaştırma ve R30 döngü deneyi yapıldı. KSP, CKAN ve kayıtlar açılmadı. Canlı VRAM ölçümü yok. Geri alma ve test R32/Rapor.md ve DURUM.md sonunda.

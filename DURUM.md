@@ -1,4 +1,4 @@
-# Güncel durum · R31 dosya kontrolü tamam, oyun testi bekliyor
+# Güncel durum · R32 dosya kontrolü tamam, oyun testi bekliyor
 
 Oyun testleri sona erdi. Devir sırasında yeni oyun başlatılmadı. Canlı süreç, CKAN seçimi ve kayıt zamanı her oturumda yeniden saptanır. Eski raporlardaki PID, klasör seçimi veya yetkilendirme geçerli sayılmaz.
 
@@ -136,3 +136,13 @@ Sadece Andromeda GameData altında üç ek dosya. KSP ve CKAN açılmadı. Kayı
 - zzz_R31_Ocean.cfg yanlış yola sahip Gurdamma, Merbel ve Puf için toplam 12 ayar kaydını kurulu StockScattererConfigs/Planets/Caustics.png dosyasına yönlendirir. Eve'nin boş yolu korunur. Etkinleşen efektlerin kendi maliyeti olabilir.
 - zz_R31_Artwork.restockblacklist iki MagneticNozzle1 ve bir RCSTankSM500 PNG ön yüklemesini hedefler. Adları WarpPlugin modellerinde, ayarlarında, DLL dizelerinde ve ortak önbellekte bulunmadı. Üçü önceki günlükte Load Cached PNG Texture satırlarında mevcut. Piksel başına dört baytla 36 MiB ham boyut, gerçek GPU tüketimi bilinmiyor. Dosyalar yerinde.
 - R31/check.py önceki zinciri denetler. Geri alma için KSP kapalıyken R31/install.tsv özetlerini karşılaştır, yalnız bu üç dosyayı GameData dışına taşı. Oyun izni geldiğinde CKAN Andromeda ve K01 kopya kayıt kuralı. Yeni günlük ile R31/check.py --live-log ve görsel kontrol gerekli. VAB'da motor ve RCS tankı, sulak dünyalarda su altı ışığı, bulutlar, harita ve tekrar uçuşlar kontrol edilmeli. K03 ile aynı sahne ve yükseklikte tekrarlı süreç VRAM, sistem VRAM, p99 ve eksik doku hatalarını ölç. Yama işaretleri görsel ve bellek doğrulaması yerine geçmez.
+
+## R32 · K03 · 31 Aralık 2026 · Codex
+
+Andromeda GameData/zz_R32_Scatterer.restockblacklist eklendi. PromisedWorlds/Misc/SunFix.cfg kendi PWFlare efektini seçiyor. Birleştirilmiş Scatterer_sunflare boş. Eski dört PNG halen önceki yükleme günlüğündeydi. İki su altı PNG'sini Scatterer kendisi dosyadan okuyor (R31/il.txt). Altı orijinal dosya diskte kaldı. Özetleri R32/files.tsv içinde.
+
+R32/check.py ile KSPCommunityFixes TextureCache gerçek dosyaları üzerinden çevrimdışı filtre karşılaştırması. R31 ve R32 için seçili dokuz girdinin toplamı 14.893.056 bayt, R31 dışlamasıyla 5.455.872 bayt, R32 de uygulanınca bu grupta sıfır. R31 için önceki 36 MiB ham RGBA8 hesabı yerine gerçek disk önbelleği 9 MiB. R32 ek fark 5,20 MiB. Bu sayılar filtre simülasyonuna ait, oyun süreci ya da GPU ölçümü yok. Önbellek silinmedi.
+
+R32/Loop.cs sentetik döngüsü R30Reuse.Cutter kodunu değiştirilmeden kullanır. Dizi uzunlukları ile denetim toplamı, dört boyutta aynı. 1024 üçgenli örnekte dizi okuma sayısı 7170'ten 2'ye indi. Sonuç R32/result.txt. Tam Unity geometri veya zaman testi yapılmadı.
+
+KSP kapalıyken geri alma için R32/install.tsv özetiyle eşleşen tek ek listeyi GameData dışına taşı. Kullanıcı izin verdiğinde CKAN Andromeda ve K01 kopya kuralı. Yeni günlükte R32/check.py --live-log, Güneş parlaması ve su altı ışığı kontrolü gerekli. Sonraki mod güncellemesinde yolları tekrar denetle.
