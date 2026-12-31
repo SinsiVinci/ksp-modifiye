@@ -43,3 +43,6 @@ DeepSeek R22 sonrası dosya incelemesi. R21 aktarımı doğrulandı. FreeIVA ve 
 
 ## R24 · Codex · 31 Aralık
 Yalnız dosya çalışması. AndromedaCare zamanlaması ve isteğe bağlı parça koşulu uygulandı. Geri alma ve ölçüm R24/Rapor.md içinde. R23 ve R24 oyun testi bekliyor. K02/K03 açık.
+
+## R25 devir hazırlığı · 31 Aralık 2026
+Codex tek geliştirici olarak Helium'a devrediyor. R25 sahiplenilmedi. Önce HELIUM-DEVIR.md oku. Oyun kapalı kalacak. Seçili R24 dosya özetleri eşleşti. Yeni oyun değişikliği yapılmadı.
