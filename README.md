@@ -1,6 +1,6 @@
 # KSP Modifiye · ortak proje belleği
 
-**R23–R29 dosya yamaları hazır. Oyun içi doğrulama bekliyor.** Windows üzerinde KSP 1.12.5, CKAN, 1920×1080. Amaç stok ölçeğinde keşif, yoğun ve çeşitli yüzeyler, hacimsel bulutlar, çalışan istasyon ve araçlar, akıcı uçuş ve güvenli kariyer.
+**R23–R30 dosya yamaları hazır. Oyun içi doğrulama bekliyor.** Windows üzerinde KSP 1.12.5, CKAN, 1920×1080. Amaç stok ölçeğinde keşif, yoğun ve çeşitli yüzeyler, hacimsel bulutlar, çalışan istasyon ve araçlar, akıcı uçuş ve güvenli kariyer.
 
 ## Yeni ajan ilk olarak ne yapacak?
 

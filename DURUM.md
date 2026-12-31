@@ -1,4 +1,4 @@
-# Güncel durum · R29 dosya kontrolü tamam, oyun testi bekliyor
+# Güncel durum · R30 dosya kontrolü tamam, oyun testi bekliyor
 
 Oyun testleri sona erdi. Devir sırasında yeni oyun başlatılmadı. Canlı süreç, CKAN seçimi ve kayıt zamanı her oturumda yeniden saptanır. Eski raporlardaki PID, klasör seçimi veya yetkilendirme geçerli sayılmaz.
 
@@ -116,3 +116,14 @@ R29Models, yalnız kurulu oyun ve Parallax derleme kimliklerinde bu üç yöntem
 R29/Mock.cs ile 28 sentetik denetim geçti. R29/check.py R27 ile R28 kontrollerini doğru klasörde çalıştırır. Önceki günlük yeni test sayılmaz. İzin sonrası CKAN Andromeda açılışında R29/check.py --live-log ile üç eşleşmeyi doğrula. K01 başlık kuralıyla ayrı kopyada K03 rotasını tekrarla. Lapat, Ovin, Bis ve Merbel'de model, gölge, çarpışma, yakın ve uzak geçişleri karşılaştır. Aynı araç ve kamera ile süreç RAM, VRAM ve kare sürelerini yaz. Geri almak için KSP kapalıyken R29/install.tsv hashini doğrula ve sadece R29Models.dll dosyasını GameData dışına taşı.
 
 R29/count.py 71 atmosfer kaydında 19 farklı tanım, 52 birebir tekrar ve 73.554 bayt tekrarlı metin buldu. Bunun 52 ayrı GPU tahsisi olduğu gösterilmedi. V4 ve V5 bulut katmanlarının içerikleri de farklı. Her iki grup korundu.
+
+## R30 · K03 · Codex · 31 Aralık 2026
+
+Andromeda GameData içine yalnız R30Reuse.dll eklendi. KSP ve CKAN açılmadı. Kayıtlar ve Samanyolu kapsam dışı. Beklenen etki geçici dizi tahsisleri ve çöp toplama yükü üzerinde. FPS, kalıcı sızıntı ve VRAM etkisi ölçülmedi.
+
+- FreeIVA MeshCutter2.GetPlanesFromTool içinde her üçgen için üç köşe dizisi, dört indeks dizisi erişimi vardı. Kalan iki indeks erişimi döngü dışındaydı. Yama aynı kesme işlemi içinde iki diziyi birer defa okur. Düzlem hesabı ve Distinct aynı kalır.
+- Kopernicus.Utility.CopyMesh sekiz kanalın değerlerini aynı sırayla doğrudan aktarır. Okunamayan, eksik veya aynı kaynak-hedefte orijinal yönteme döner. SerializeMesh altı diziyi uzunluk ve içerik için ikişer kez almak yerine mevcut yerel değişkenleri kullanır. Disk yazma sırası korunur. Kariyer kaydıyla ilgili bir değişiklik yok.
+- Atmosphere.CloudsRaymarchedVolume.EvaluateDensityValue bulut eğrisinin boşluk kontrolünde keys dizisi yerine length kullanır. Eğri değerlendirmesi, çözünürlük ve katmanlar korunur.
+- Harmony yamaları Andromeda yoluna, oyun ve mod derleme kimliklerine bağlı. Kod akışı değişirse yöntem atlanabilir. Orijinal DLL'ler yerinde. R30/details.txt kurulu sürümün inceleme çıktısı. Test.cs ve Stubs.cs ile 66 sentetik kontrol geçti. Dinamik yöntemlerde kısa örnek komut dizileri kullanıldı. Oyun motoru veya gerçek Harmony oturumu test edilmedi.
+- R30/check.py önceki testleri de çağırır. KSP kapalıyken geri alma için R30/install.tsv ile özeti karşılaştırıp yalnız R30Reuse.dll dosyasını GameData dışına taşı. Önceki raporlardaki sayılar kontrol çıktısı, yeni kazanç olarak toplama.
+- Kullanıcı izin verdiğinde K01 başlık kuralına uygun kopya ve CKAN Andromeda ile aç. R30/check.py --live-log dört kanca işaretini arar. İşaretler gerçek performans kanıtı değildir. İlk açılışta gezegen geometri önbelleği ve yükleme hataları, kabinde kapı ve geçişler, Kerbin ve Lapat bulutları, K03 sahne turunda özel RAM ile p99 kare süresi karşılaştırılmalı. Özellikle InvalidProgramException ve Harmony hatası denetlenmeli.

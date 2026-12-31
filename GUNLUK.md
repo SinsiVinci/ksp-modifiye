@@ -69,3 +69,6 @@ Andromeda GameData/zz_R28_Orion.restockblacklist eklendi. Önceki günlükte yü
 
 ## R29 · 31 Aralık 2026 · Codex · K03 · 1f85bf5 sonrası
 Yalnız Andromeda R29Models.dll eklendi. Parallax model kopyaları için yedi çağrı hedeflendi. 28 sentetik denetim geçti. Oyun ve kayıtlar açılmadı. Canlı bellek etkisi belirsiz. Geri alma ve ilk izinli test R29/Rapor.md ve DURUM.md sonunda.
+
+## R30 · 31 Aralık 2026 · Codex · K03 · 6625dc6 sonrası
+Andromeda R30Reuse.dll eklendi. FreeIVA, Kopernicus ve Atmosphere geçici dizi tekrarları hedeflendi. 66 sentetik kontrol geçti. Oyun, CKAN ve kayıtlar açılmadı. Canlı ölçüm yok. Geri alma ve ilk izinli test R30/Rapor.md ve DURUM.md sonunda.
